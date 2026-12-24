@@ -1,0 +1,31 @@
+name: kpibench
+version: "1.0"
+profile: kpibench
+model-paths: ["models"]
+test-paths: ["tests"]
+flags:
+  send_anonymous_usage_stats: false
+  require_ref_searches_node_package_before_root: false
+vars:
+  disable_tracking: true
+  # Speed only, scoring is unaffected: skip Elementary's run/artifact logging and keep the
+  # per-test anomaly score tables so the harness can read them directly.
+  disable_dbt_artifacts_autoupload: true
+  disable_run_results: true
+  disable_tests_results: true
+  disable_dbt_invocation_autoupload: true
+  clean_elementary_temp_tables: false
+  # Elementary training window: one year, the length of the calibration period (56 weeks = 392 days).
+  # The calibration run overrides these with 53 weeks (371 days) because no data exists before 2013.
+  train_weeks: 56
+  train_days: 392
+  # Detection window: everything inside the loaded slice that may be scored.
+  det_days: 28
+  # L1 row-count check: share of known stores that must report each day.
+  l1_min_share_default: 0.90
+  l1_min_share_calibrated: 1.0
+models:
+  kpibench:
+    +materialized: table
+  elementary:
+    +schema: elementary

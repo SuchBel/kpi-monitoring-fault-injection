@@ -1,0 +1,231 @@
+scenario,magnitude,seed,start_date,end_date,segment,n_stores,n_rows_changed
+A_segment_inflation,100pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+A_segment_inflation,100pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+A_segment_inflation,100pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+A_segment_inflation,100pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+A_segment_inflation,100pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+A_segment_inflation,100pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+A_segment_inflation,100pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+A_segment_inflation,100pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+A_segment_inflation,100pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+A_segment_inflation,100pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+A_segment_inflation,10pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+A_segment_inflation,10pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+A_segment_inflation,10pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+A_segment_inflation,10pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+A_segment_inflation,10pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+A_segment_inflation,10pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+A_segment_inflation,10pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+A_segment_inflation,10pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+A_segment_inflation,10pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+A_segment_inflation,10pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+A_segment_inflation,25pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+A_segment_inflation,25pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+A_segment_inflation,25pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+A_segment_inflation,25pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+A_segment_inflation,25pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+A_segment_inflation,25pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+A_segment_inflation,25pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+A_segment_inflation,25pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+A_segment_inflation,25pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+A_segment_inflation,25pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+A_segment_inflation,50pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+A_segment_inflation,50pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+A_segment_inflation,50pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+A_segment_inflation,50pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+A_segment_inflation,50pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+A_segment_inflation,50pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+A_segment_inflation,50pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+A_segment_inflation,50pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+A_segment_inflation,50pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+A_segment_inflation,50pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+A_segment_inflation,5pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+A_segment_inflation,5pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+A_segment_inflation,5pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+A_segment_inflation,5pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+A_segment_inflation,5pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+A_segment_inflation,5pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+A_segment_inflation,5pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+A_segment_inflation,5pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+A_segment_inflation,5pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+A_segment_inflation,5pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+B_definition_change,100pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+B_definition_change,100pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+B_definition_change,100pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+B_definition_change,100pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+B_definition_change,100pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+B_definition_change,100pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+B_definition_change,100pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+B_definition_change,100pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+B_definition_change,100pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+B_definition_change,100pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+B_definition_change,10pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+B_definition_change,10pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+B_definition_change,10pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+B_definition_change,10pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+B_definition_change,10pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+B_definition_change,10pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+B_definition_change,10pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+B_definition_change,10pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+B_definition_change,10pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+B_definition_change,10pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+B_definition_change,25pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+B_definition_change,25pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+B_definition_change,25pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+B_definition_change,25pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+B_definition_change,25pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+B_definition_change,25pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+B_definition_change,25pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+B_definition_change,25pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+B_definition_change,25pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+B_definition_change,25pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+B_definition_change,50pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+B_definition_change,50pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+B_definition_change,50pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+B_definition_change,50pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+B_definition_change,50pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+B_definition_change,50pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+B_definition_change,50pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+B_definition_change,50pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+B_definition_change,50pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+B_definition_change,50pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+B_definition_change,5pct,0,2015-04-14,2015-07-31,Assortment=a,593,53671
+B_definition_change,5pct,1,2014-03-05,2015-07-31,StoreType=c,148,60595
+B_definition_change,5pct,2,2015-01-29,2015-07-31,Assortment=c,513,78503
+B_definition_change,5pct,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+B_definition_change,5pct,4,2014-02-11,2015-07-31,StoreType=d,348,141922
+B_definition_change,5pct,5,2015-02-03,2015-07-31,StoreType=c,148,21940
+B_definition_change,5pct,6,2015-06-12,2015-07-31,Assortment=c,513,22151
+B_definition_change,5pct,7,2014-05-30,2015-07-31,Assortment=a,593,192709
+B_definition_change,5pct,8,2015-04-07,2015-07-31,StoreType=c,148,14277
+B_definition_change,5pct,9,2015-03-25,2015-07-31,StoreType=d,348,36689
+C_duplicate_window,14d_100pct,0,2015-04-14,2015-04-27,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,1,2014-03-05,2014-03-18,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,2,2015-01-29,2015-02-11,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,3,2014-01-21,2014-02-03,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,4,2014-02-11,2014-02-24,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,5,2015-02-03,2015-02-16,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,6,2015-06-12,2015-06-25,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,7,2014-05-30,2014-06-12,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,8,2015-04-07,2015-04-20,random 100% of stores,1115,15610
+C_duplicate_window,14d_100pct,9,2015-03-25,2015-04-07,random 100% of stores,1115,15610
+C_duplicate_window,14d_10pct,0,2015-04-14,2015-04-27,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,1,2014-03-05,2014-03-18,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,2,2015-01-29,2015-02-11,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,3,2014-01-21,2014-02-03,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,4,2014-02-11,2014-02-24,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,5,2015-02-03,2015-02-16,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,6,2015-06-12,2015-06-25,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,7,2014-05-30,2014-06-12,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,8,2015-04-07,2015-04-20,random 10% of stores,112,1568
+C_duplicate_window,14d_10pct,9,2015-03-25,2015-04-07,random 10% of stores,112,1568
+C_duplicate_window,14d_30pct,0,2015-04-14,2015-04-27,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,1,2014-03-05,2014-03-18,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,2,2015-01-29,2015-02-11,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,3,2014-01-21,2014-02-03,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,4,2014-02-11,2014-02-24,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,5,2015-02-03,2015-02-16,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,6,2015-06-12,2015-06-25,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,7,2014-05-30,2014-06-12,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,8,2015-04-07,2015-04-20,random 30% of stores,334,4676
+C_duplicate_window,14d_30pct,9,2015-03-25,2015-04-07,random 30% of stores,334,4676
+C_duplicate_window,30d_100pct,0,2015-04-14,2015-05-13,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,1,2014-03-05,2014-04-03,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,2,2015-01-29,2015-02-27,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,3,2014-01-21,2014-02-19,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,4,2014-02-11,2014-03-12,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,5,2015-02-03,2015-03-04,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,6,2015-06-12,2015-07-11,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,7,2014-05-30,2014-06-28,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,8,2015-04-07,2015-05-06,random 100% of stores,1115,33450
+C_duplicate_window,30d_100pct,9,2015-03-25,2015-04-23,random 100% of stores,1115,33450
+C_duplicate_window,30d_10pct,0,2015-04-14,2015-05-13,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,1,2014-03-05,2014-04-03,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,2,2015-01-29,2015-02-27,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,3,2014-01-21,2014-02-19,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,4,2014-02-11,2014-03-12,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,5,2015-02-03,2015-03-04,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,6,2015-06-12,2015-07-11,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,7,2014-05-30,2014-06-28,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,8,2015-04-07,2015-05-06,random 10% of stores,112,3360
+C_duplicate_window,30d_10pct,9,2015-03-25,2015-04-23,random 10% of stores,112,3360
+C_duplicate_window,30d_30pct,0,2015-04-14,2015-05-13,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,1,2014-03-05,2014-04-03,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,2,2015-01-29,2015-02-27,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,3,2014-01-21,2014-02-19,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,4,2014-02-11,2014-03-12,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,5,2015-02-03,2015-03-04,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,6,2015-06-12,2015-07-11,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,7,2014-05-30,2014-06-28,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,8,2015-04-07,2015-05-06,random 30% of stores,334,10020
+C_duplicate_window,30d_30pct,9,2015-03-25,2015-04-23,random 30% of stores,334,10020
+C_duplicate_window,7d_100pct,0,2015-04-14,2015-04-20,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,1,2014-03-05,2014-03-11,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,2,2015-01-29,2015-02-04,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,3,2014-01-21,2014-01-27,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,4,2014-02-11,2014-02-17,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,5,2015-02-03,2015-02-09,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,6,2015-06-12,2015-06-18,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,7,2014-05-30,2014-06-05,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,8,2015-04-07,2015-04-13,random 100% of stores,1115,7805
+C_duplicate_window,7d_100pct,9,2015-03-25,2015-03-31,random 100% of stores,1115,7805
+C_duplicate_window,7d_10pct,0,2015-04-14,2015-04-20,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,1,2014-03-05,2014-03-11,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,2,2015-01-29,2015-02-04,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,3,2014-01-21,2014-01-27,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,4,2014-02-11,2014-02-17,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,5,2015-02-03,2015-02-09,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,6,2015-06-12,2015-06-18,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,7,2014-05-30,2014-06-05,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,8,2015-04-07,2015-04-13,random 10% of stores,112,784
+C_duplicate_window,7d_10pct,9,2015-03-25,2015-03-31,random 10% of stores,112,784
+C_duplicate_window,7d_30pct,0,2015-04-14,2015-04-20,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,1,2014-03-05,2014-03-11,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,2,2015-01-29,2015-02-04,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,3,2014-01-21,2014-01-27,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,4,2014-02-11,2014-02-17,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,5,2015-02-03,2015-02-09,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,6,2015-06-12,2015-06-18,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,7,2014-05-30,2014-06-05,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,8,2015-04-07,2015-04-13,random 30% of stores,334,2338
+C_duplicate_window,7d_30pct,9,2015-03-25,2015-03-31,random 30% of stores,334,2338
+D_silent_drop,20pct,0,2015-04-14,2015-07-31,random 20% of stores,223,24307
+D_silent_drop,20pct,1,2014-03-05,2015-07-31,random 20% of stores,223,107446
+D_silent_drop,20pct,2,2015-01-29,2015-07-31,random 20% of stores,223,41032
+D_silent_drop,20pct,3,2014-01-21,2015-07-31,random 20% of stores,223,116299
+D_silent_drop,20pct,4,2014-02-11,2015-07-31,random 20% of stores,223,112352
+D_silent_drop,20pct,5,2015-02-03,2015-07-31,random 20% of stores,223,39917
+D_silent_drop,20pct,6,2015-06-12,2015-07-31,random 20% of stores,223,11150
+D_silent_drop,20pct,7,2014-05-30,2015-07-31,random 20% of stores,223,90476
+D_silent_drop,20pct,8,2015-04-07,2015-07-31,random 20% of stores,223,25868
+D_silent_drop,20pct,9,2015-03-25,2015-07-31,random 20% of stores,223,28767
+D_silent_drop,50pct,0,2015-04-14,2015-07-31,random 50% of stores,558,60822
+D_silent_drop,50pct,1,2014-03-05,2015-07-31,random 50% of stores,558,273196
+D_silent_drop,50pct,2,2015-01-29,2015-07-31,random 50% of stores,558,102672
+D_silent_drop,50pct,3,2014-01-21,2015-07-31,random 50% of stores,558,294246
+D_silent_drop,50pct,4,2014-02-11,2015-07-31,random 50% of stores,558,282712
+D_silent_drop,50pct,5,2015-02-03,2015-07-31,random 50% of stores,558,99882
+D_silent_drop,50pct,6,2015-06-12,2015-07-31,random 50% of stores,558,27900
+D_silent_drop,50pct,7,2014-05-30,2015-07-31,random 50% of stores,558,222816
+D_silent_drop,50pct,8,2015-04-07,2015-07-31,random 50% of stores,558,64728
+D_silent_drop,50pct,9,2015-03-25,2015-07-31,random 50% of stores,558,71982
+D_silent_drop,5pct,0,2015-04-14,2015-07-31,random 5% of stores,56,6104
+D_silent_drop,5pct,1,2014-03-05,2015-07-31,random 5% of stores,56,26760
+D_silent_drop,5pct,2,2015-01-29,2015-07-31,random 5% of stores,56,10304
+D_silent_drop,5pct,3,2014-01-21,2015-07-31,random 5% of stores,56,29352
+D_silent_drop,5pct,4,2014-02-11,2015-07-31,random 5% of stores,56,28544
+D_silent_drop,5pct,5,2015-02-03,2015-07-31,random 5% of stores,56,10024
+D_silent_drop,5pct,6,2015-06-12,2015-07-31,random 5% of stores,56,2800
+D_silent_drop,5pct,7,2014-05-30,2015-07-31,random 5% of stores,56,22496
+D_silent_drop,5pct,8,2015-04-07,2015-07-31,random 5% of stores,56,6496
+D_silent_drop,5pct,9,2015-03-25,2015-07-31,random 5% of stores,56,7224
+E_stale_segment,freeze,0,2015-04-14,2015-07-31,Assortment=a,593,64637
+E_stale_segment,freeze,1,2014-03-05,2015-07-31,StoreType=c,148,73496
+E_stale_segment,freeze,2,2015-01-29,2015-07-31,Assortment=c,513,94392
+E_stale_segment,freeze,3,2014-01-21,2015-07-31,StoreType=b,17,9285
+E_stale_segment,freeze,4,2014-02-11,2015-07-31,StoreType=d,348,171624
+E_stale_segment,freeze,5,2015-02-03,2015-07-31,StoreType=c,148,26492
+E_stale_segment,freeze,6,2015-06-12,2015-07-31,Assortment=c,513,25650
+E_stale_segment,freeze,7,2014-05-30,2015-07-31,Assortment=a,593,232644
+E_stale_segment,freeze,8,2015-04-07,2015-07-31,StoreType=c,148,17168
+E_stale_segment,freeze,9,2015-03-25,2015-07-31,StoreType=d,348,44892

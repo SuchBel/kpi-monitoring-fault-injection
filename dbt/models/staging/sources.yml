@@ -1,0 +1,60 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: sales
+        columns:
+          - name: Store
+            tests:
+              - not_null: {config: {tags: [l1]}}
+              - relationships:
+                  arguments: {to: "source('raw', 'stores')", field: Store}
+                  config: {tags: [l1]}
+          - name: Date
+            tests: [{not_null: {config: {tags: [l1]}}}]
+          - name: Sales
+            tests: [{not_null: {config: {tags: [l1]}}}]
+          - name: Customers
+            tests: [{not_null: {config: {tags: [l1]}}}]
+          - name: DayOfWeek
+            tests:
+              - accepted_values:
+                  arguments: {values: [1, 2, 3, 4, 5, 6, 7], quote: false}
+                  config: {tags: [l1]}
+          - name: Open
+            tests:
+              - accepted_values:
+                  arguments: {values: [0, 1], quote: false}
+                  config: {tags: [l1]}
+          - name: Promo
+            tests:
+              - accepted_values:
+                  arguments: {values: [0, 1], quote: false}
+                  config: {tags: [l1]}
+          - name: SchoolHoliday
+            tests:
+              - accepted_values:
+                  arguments: {values: [0, 1], quote: false}
+                  config: {tags: [l1]}
+          - name: StateHoliday
+            tests:
+              - accepted_values:
+                  arguments: {values: ['0', 'a', 'b', 'c']}
+                  config: {tags: [l1]}
+      - name: stores
+        columns:
+          - name: Store
+            tests:
+              - not_null: {config: {tags: [l1]}}
+              - unique: {config: {tags: [l1]}}
+          - name: StoreType
+            tests:
+              - accepted_values:
+                  arguments: {values: [a, b, c, d]}
+                  config: {tags: [l1]}
+          - name: Assortment
+            tests:
+              - accepted_values:
+                  arguments: {values: [a, b, c]}
+                  config: {tags: [l1]}

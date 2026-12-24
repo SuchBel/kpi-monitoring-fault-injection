@@ -1,0 +1,19 @@
+{
+  "seeds": 10,
+  "horizon_days": 28,
+  "primary_budget": 0.02,
+  "fault_runs": 230,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "dbt-core": "1.11.17",
+    "dbt-duckdb": "1.11.1",
+    "duckdb": "1.5.5",
+    "elementary-data": "0.26.1",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "fingerprint": "8f027aa684bc",
+  "revenue_per_customer_2013": 8.9955,
+  "finished": "2026-12-24T12:41:44"
+}

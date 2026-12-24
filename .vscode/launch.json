@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Smoke test (tool compatibility)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\scripts\\smoke_test.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}\\src",
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "pytest",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": [
+        "tests",
+        "-q"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}\\src",
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "Benchmark (2 seeds)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "kpibench.run",
+      "args": [
+        "--seeds",
+        "2",
+        "--workers",
+        "1"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}\\src",
+        "PYTHONUTF8": "1"
+      }
+    }
+  ]
+}

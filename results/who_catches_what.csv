@@ -1,0 +1,6 @@
+scenario,L1_dbt_tests,L2_elementary,L3_context
+A_segment_inflation,0.0,0.66,0.76
+B_definition_change,0.0,0.68,0.7
+C_duplicate_window,1.0,0.9666666666666667,1.0
+D_silent_drop,1.0,0.8,1.0
+E_stale_segment,0.0,1.0,1.0

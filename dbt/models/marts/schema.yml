@@ -1,0 +1,172 @@
+version: 2
+# L2: Elementary anomaly tests. Two variants; see docs/design_decisions.md.
+models:
+  - name: daily_store_sales
+    tests:
+      - elementary.volume_anomalies:
+          name: l2_configured_volume
+          config: {tags: [l2_configured]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_weeks') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            seasonality: day_of_week
+      - elementary.freshness_anomalies:
+          name: l2_configured_freshness
+          config: {tags: [l2_configured]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_weeks') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            seasonality: day_of_week
+      - elementary.dimension_anomalies:
+          name: l2_configured_dim_store_type
+          config: {tags: [l2_configured]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_weeks') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            seasonality: day_of_week
+            dimensions: [store_type]
+      - elementary.dimension_anomalies:
+          name: l2_configured_dim_assortment
+          config: {tags: [l2_configured]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_weeks') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            seasonality: day_of_week
+            dimensions: [assortment]
+      - elementary.volume_anomalies:
+          name: l2_default_volume
+          config: {tags: [l2_default]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_days') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+      - elementary.freshness_anomalies:
+          name: l2_default_freshness
+          config: {tags: [l2_default]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_days') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+      - elementary.dimension_anomalies:
+          name: l2_default_dim_store_type
+          config: {tags: [l2_default]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_days') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            dimensions: [store_type]
+      - elementary.dimension_anomalies:
+          name: l2_default_dim_assortment
+          config: {tags: [l2_default]}
+          arguments:
+            timestamp_column: sales_date
+            time_bucket: {period: day, count: 1}
+            training_period: {period: day, count: "{{ var('train_days') }}"}
+            detection_period: {period: day, count: "{{ var('det_days') }}"}
+            dimensions: [assortment]
+    columns:
+      - name: sales
+        tests:
+          - elementary.column_anomalies:
+              name: l2_configured_sales_by_store_type
+              config: {tags: [l2_configured]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_weeks') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                seasonality: day_of_week
+                column_anomalies: [average]
+                dimensions: [store_type, is_promo]
+                where_expression: "is_open"
+          - elementary.column_anomalies:
+              name: l2_configured_sales_by_assortment
+              config: {tags: [l2_configured]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_weeks') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                seasonality: day_of_week
+                column_anomalies: [average]
+                dimensions: [assortment, is_promo]
+                where_expression: "is_open"
+          - elementary.column_anomalies:
+              name: l2_default_sales_by_store_type
+              config: {tags: [l2_default]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_days') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                column_anomalies: [average]
+                dimensions: [store_type]
+          - elementary.column_anomalies:
+              name: l2_default_sales_by_assortment
+              config: {tags: [l2_default]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_days') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                column_anomalies: [average]
+                dimensions: [assortment]
+  - name: kpi_daily
+    columns:
+      - name: total_sales
+        tests:
+          - elementary.column_anomalies:
+              name: l2_configured_mart_total_sales
+              config: {tags: [l2_configured]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_weeks') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                seasonality: day_of_week
+                column_anomalies: [average]
+                dimensions: [segment_type, segment_value, is_promo]
+          - elementary.column_anomalies:
+              name: l2_default_mart_total_sales
+              config: {tags: [l2_default]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_days') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                column_anomalies: [average]
+                dimensions: [segment_type, segment_value]
+      - name: sales_per_customer
+        tests:
+          - elementary.column_anomalies:
+              name: l2_configured_mart_sales_per_customer
+              config: {tags: [l2_configured]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_weeks') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                seasonality: day_of_week
+                column_anomalies: [average]
+                dimensions: [segment_type, segment_value, is_promo]
+          - elementary.column_anomalies:
+              name: l2_default_mart_sales_per_customer
+              config: {tags: [l2_default]}
+              arguments:
+                timestamp_column: sales_date
+                time_bucket: {period: day, count: 1}
+                training_period: {period: day, count: "{{ var('train_days') }}"}
+                detection_period: {period: day, count: "{{ var('det_days') }}"}
+                column_anomalies: [average]
+                dimensions: [segment_type, segment_value]

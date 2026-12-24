@@ -1,0 +1,9 @@
+dbt-core==1.11.17
+dbt-duckdb==1.11.1
+duckdb==1.5.5
+elementary-data==0.26.1
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.7
+pytest==8.4.2

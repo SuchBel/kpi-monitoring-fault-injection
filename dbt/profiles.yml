@@ -1,0 +1,19 @@
+# Local DuckDB file only; no credentials. The path is set per run by the Python harness.
+kpibench:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('KPI_DUCKDB_PATH', 'kpi.duckdb') }}"
+      schema: main
+      threads: 1
+      keep_open: false
+elementary:
+  target: default
+  outputs:
+    default:
+      type: duckdb
+      path: "{{ env_var('KPI_DUCKDB_PATH', 'kpi.duckdb') }}"
+      schema: main_elementary
+      threads: 1
+      keep_open: false
