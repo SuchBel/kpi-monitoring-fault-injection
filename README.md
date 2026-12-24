@@ -155,7 +155,7 @@ runs go in parallel.
 
 ## Outputs
 
-- `results/report.html`, PNG charts and CSV tables (`daily_scores.csv` holds every day-level score)
+- `results/report.html` (built when you run the project, not stored in the repo), PNG charts and CSV tables (`daily_scores.csv` holds every day-level score)
 - [docs/incidents/](docs/incidents/): one short blameless write-up per motivating scenario
 - [docs/data_notes.md](docs/data_notes.md), [docs/design_decisions.md](docs/design_decisions.md)
 

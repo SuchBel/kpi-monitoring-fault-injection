@@ -17,3 +17,5 @@ __pycache__/
 edr_target/
 # local copy used to create .vscode/
 vscode-config/
+# rebuilt by run_all.ps1; charts and CSVs are committed instead
+results/report.html
