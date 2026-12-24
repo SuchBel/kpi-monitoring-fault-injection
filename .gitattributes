@@ -1,3 +1,5 @@
 * text=auto
 *.ps1 text eol=crlf
 *.png binary
+# benchmark output, not source code: keep it out of GitHub's language bar
+results/** linguist-generated=true
